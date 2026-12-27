@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TradeSlip</title>
+<meta name="description" content="Make receipts, invoices and quotes in your browser, and send them on WhatsApp.">
+<meta name="theme-color" content="#27307F">
+<meta name="apple-mobile-web-app-title" content="TradeSlip">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+<style>#nav, .foot { padding-bottom: env(safe-area-inset-bottom); } .sheet { padding-bottom: calc(18px + env(safe-area-inset-bottom)); }</style>
+</head>
+<body>
+<main id="view"></main>
+<nav id="nav" aria-label="Main" hidden></nav>
+<div id="layer"></div>
+<div id="toast" role="status"></div>
+<input type="file" id="file" hidden>
+<template id="privacy">
+<p>Last updated: 27 December 2026</p>
+<p>TradeSlip lets you write receipts, invoices and quotes on your phone. This page says what happens to your information.</p>
+<h3>Your business records</h3>
+<p>Your business details, customers, items, prices and documents are saved on your phone. We do not have a server, we do not receive your records and we cannot see them. <span data-on="android">If backup is turned on in your phone's settings, Android may keep a copy of the app's data in your own Google account.</span><span data-on="ios">If iCloud Backup is turned on, your iPhone may keep a copy of the app's data in your own iCloud account.</span><span data-on="web">They are kept by the browser you use, so clearing its website data removes them. Save a backup file in Settings from time to time.</span></p>
+<h3>When you share</h3>
+<p>A document leaves the app only when you choose to send or save it. After that, the app you sent it with, such as WhatsApp or your email, handles it under its own policy.</p>
+<h3>Pictures</h3>
+<p>If you add a logo, the app reads only the picture you pick. It does not look at your other photos.</p>
+<div data-on="web"><h3>Adverts</h3>
+<p>This web version has no adverts and does not count or follow its visitors. The website is hosted by GitHub, which may log visitors' IP addresses for security.</p></div>
+<div data-on="android ios"><h3>Adverts</h3>
+<p>The free version shows adverts from Google AdMob. To show and measure adverts and to stop fraud, Google collects information such as your IP address (which can suggest your general location), <span data-on="android">your device's advertising ID, </span>how you interact with the app and adverts, and crash and performance details. Your business records are not part of this. You can read more at policies.google.com/technologies/partner-sites. <span data-on="android">You can delete or reset your advertising ID in your phone's settings.</span><span data-on="ios">The app does not ask to track you across other companies' apps, so it does not receive your iPhone's advertising ID.</span> Where the law asks for it, the app requests your consent first, and you can change your choice in Settings.</p>
+<p>TradeSlip Pro removes adverts.</p>
+<h3>Buying Pro</h3>
+<p><span data-on="android">Google Play</span><span data-on="ios">Apple</span> handles the payment. We do not see your card or bank details.</p></div>
+<h3>Deleting your information</h3>
+<p>You can delete any document in the app. <span data-on="android">Uninstalling the app, or clearing its storage in your phone's settings, </span><span data-on="ios">Deleting the app from your iPhone </span><span data-on="web">Clearing this website's data in your browser </span>removes everything on the phone. Copies you saved or sent elsewhere stay until you delete them there.</p>
+<h3>Children</h3>
+<p>TradeSlip is made for business owners and is not aimed at children.</p>
+<h3>Contact</h3>
+<p>Questions about privacy: sambangbose@gmail.com</p>
+</template>
+<script>window.TRADESLIP_WEB = true; if (navigator.serviceWorker) navigator.serviceWorker.register("sw.js"); if (navigator.storage && navigator.storage.persist) navigator.storage.persist();</script>
+<script src="core.js"></script>
+<script src="render.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

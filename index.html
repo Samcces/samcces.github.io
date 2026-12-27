@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TradeSlip: receipts, invoices and quotes from your phone</title>
-<meta name="description" content="TradeSlip is an Android app that makes receipts, invoices and quotes you can send on WhatsApp. It works without internet.">
+<meta name="description" content="TradeSlip makes receipts, invoices and quotes on your phone that you can send on WhatsApp. It works without internet.">
 <link rel="icon" href="icon.png">
 <style>
 @font-face { font-family: Familjen; src: url(font.woff2) format("woff2"); font-weight: 400 700; }
@@ -18,7 +18,8 @@ a { color: inherit; }
 .name img { width: 48px; height: 48px; margin-right: 10px; }
 h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.02; letter-spacing: -.03em; margin: 28px 0 18px; }
 .top p { color: #dfe3f6; font-size: 21px; max-width: 26em; }
-.top .soon { display: inline-block; margin-top: 28px; background: #f8e69a; color: #1c1d2b; font-weight: 700; padding: 12px 18px; border-radius: 10px; font-size: 18px; }
+.top .next { font-size: 17px; margin-top: 12px; }
+.top .soon { text-decoration: none;  display: inline-block; margin-top: 28px; background: #f8e69a; color: #1c1d2b; font-weight: 700; padding: 12px 18px; border-radius: 10px; font-size: 18px; }
 .slip { position: relative; max-width: 400px; margin: 0 auto; width: 100%; }
 .slip::before, .slip::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: #f8e69a; transform: rotate(7deg); }
 .slip::after { background: #f8cfd9; transform: rotate(3deg); }
@@ -26,7 +27,7 @@ h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.02; letter-spacing: -.03e
 .three { display: grid; grid-template-columns: repeat(3, 1fr); }
 .three div { padding: 44px 32px; } .three div:nth-child(1) { background: #eef0f8; } .three div:nth-child(2) { background: #f8cfd9; } .three div:nth-child(3) { background: #f8e69a; }
 h2 { font-size: 26px; line-height: 1.15; margin-bottom: 8px; }
-.more { padding-top: 56px; padding-bottom: 56px; max-width: 760px; } .more p { margin-bottom: 14px; }
+.more { padding-top: 56px; padding-bottom: 56px; max-width: 760px; } .more p, .more ol { margin-bottom: 14px; } .more ol { padding-left: 1.3em; }
 footer { border-top: 1px solid #d9dcea; padding: 24px 0 40px; } footer a { margin-right: 22px; display: inline-block; padding: 6px 0; }
 @media (max-width: 760px) { .top .in { grid-template-columns: 1fr; padding-top: 32px; gap: 48px; } .three { grid-template-columns: 1fr; } .three div { padding: 28px 24px; } }
 </style>
@@ -37,7 +38,8 @@ footer { border-top: 1px solid #d9dcea; padding: 24px 0 40px; } footer a { margi
     <div class="name"><img src="icon.png" alt="">TradeSlip</div>
     <h1>Your receipt book, on your phone</h1>
     <p>Type the item and the price. TradeSlip adds it up and makes a clean receipt you can send on WhatsApp.</p>
-    <p class="soon">Coming soon to Google Play</p>
+    <p><a class="soon" href="app/">Use it free in your browser</a></p>
+    <p class="next">Android app coming soon to Google Play</p>
   </div>
   <div class="slip"><img src="receipt.png" alt="A sample TradeSlip receipt with three items, a total of 45,000 naira and a PAID stamp"></div>
 </div></header>
@@ -50,7 +52,10 @@ footer { border-top: 1px solid #d9dcea; padding: 24px 0 40px; } footer a { margi
   <h2>Know what came in and who owes you</h2>
   <p>TradeSlip keeps every document, shows today's and this month's money, and lists customers who have not finished paying.</p>
   <p>It works without internet and needs no sign-up. Your records are saved on your phone, and we cannot see them.</p>
-  <p>The app is free with adverts. A single payment for Pro removes them and adds your logo.</p>
+  <p>The Android app is free with adverts. A single payment for Pro removes them and adds your logo. The browser version has no adverts and no Pro.</p>
+  <h2 id="iphone" style="margin-top:36px">Put it on your iPhone</h2>
+  <ol><li>Open <a href="app/">TradeSlip</a> in Safari.</li><li>Tap Share, then Add to Home Screen, then Add.</li><li>Open TradeSlip from your home screen before you type anything. It then works without internet.</li></ol>
+  <p>Your records stay on that iPhone. Save a backup file from Settings now and then, because deleting TradeSlip from the home screen can delete them.</p>
 </section>
 <footer><div class="in"><a href="tradeslip-privacy.html">Privacy policy</a><a href="mailto:sambangbose@gmail.com">sambangbose@gmail.com</a></div></footer>
 </body>
